@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@font-face {
+    font-family: font1;
+    src: url(../public/fonts/Lausanne-300.woff2);
+}
+@font-face {
+    font-family: font2;
+    src: url(../public/fonts/Lausanne-500.woff2);
+}
+@font-face {
+    font-family: bebas1;
+    src: url(../public//fonts/bebas-note.light.ttf);
+}
+@font-face {
+    font-family: bebas2;
+    src: url(../public/fonts/bebas-note.bold.ttf);
+}
+@font-face {
+    font-family: bebas3;
+    src: url(../public/fonts/bebas-note.regular.ttf);
+}
+@font-face {
+    font-family: monique;
+    src: url(../public/fonts/MoniguedemoRegular-gwlL1.otf);
+}
+
+body, html {
+    height: 100%;
+    width: 100%;
+    background: #fbf5dfd2;
+    overflow-x: hidden;
+}
